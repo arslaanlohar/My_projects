@@ -12,7 +12,7 @@ def apply_discount(price, discount):
     if discount < 0 or discount > 100:
         return "The discount should be between 0 and 100"
 
-    # 👇 Ye line missing thi
+    
     return price - (price * discount / 100)
 apply_discount(100,20)
 print(apply_discount)
